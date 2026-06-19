@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Blog do Willian</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+    }
+
+    header {
+      background: #1e88e5;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      background: #1565c0;
+    }
+
+    nav button {
+      background: none;
+      border: none;
+      color: white;
+      padding: 15px 20px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    nav button:hover {
+      background: #0d47a1;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 20px auto;
+      padding: 20px;
+      background: white;
+      border-radius: 10px;
+    }
+
+    .post {
+      border-bottom: 1px solid #ddd;
+      padding: 10px 0;
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #1e88e5;
+      color: white;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Blog do Willian</h1>
+  <p>Vôlei • Música • Outros Esportes</p>
+</header>
+
+<nav>
+  <button onclick="showSection('volei')">Vôlei</button>
+  <button onclick="showSection('musica')">Música</button>
+  <button onclick="showSection('esportes')">Outros Esportes</button>
+</nav>
+
+<div class="container">
+
+  <div id="volei">
+    <h2>🏐 Vôlei</h2>
+    <div class="post">
+      <h3>Dica de Treino</h3>
+      <p>Treine saque e recepção todos os dias para melhorar seu desempenho.</p>
+    </div>
+    <div class="post">
+      <h3>Curiosidade</h3>
+      <p>O vôlei foi criado em 1895 por William G. Morgan.</p>
+    </div>
+  </div>
+
+  <div id="musica" class="hidden">
+    <h2>🎵 Música</h2>
+    <div class="post">
+      <h3>Playlist do momento</h3>
+      <p>Escute músicas que te motivem durante o treino.</p>
+    </div>
+    <div class="post">
+      <h3>Benefícios</h3>
+      <p>A música ajuda na concentração e desempenho esportivo.</p>
+    </div>
+  </div>
+
+  <div id="esportes" class="hidden">
+    <h2>⚽ Outros Esportes</h2>
+    <div class="post">
+      <h3>Futebol</h3>
+      <p>O esporte mais popular do mundo ajuda no condicionamento físico.</p>
+    </div>
+    <div class="post">
+      <h3>Basquete</h3>
+      <p>Ótimo para reflexo, salto e coordenação motora.</p>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  <p>© 2026 Blog do Willian</p>
+</footer>
+
+<script>
+  function showSection(section) {
+    document.getElementById("volei").classList.add("hidden");
+    document.getElementById("musica").classList.add("hidden");
+    document.getElementById("esportes").classList.add("hidden");
+
+    document.getElementById(section).classList.remove("hidden");
+  }
+</script>
+
+</body>
+</html>
